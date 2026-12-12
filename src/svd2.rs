@@ -1,6 +1,6 @@
 //! SVD decomposition for 2x2 matrices.
 
-#[cfg(not(feature = "std"))]
+// Through simba, so the `libm` feature (`simba/libm_force`) routes the transcendentals to libm with `std` on too.
 use simba::scalar::{ComplexField, RealField};
 
 /// Macro to generate Svd2 for a specific scalar type.
